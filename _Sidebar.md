@@ -3,7 +3,7 @@
 * [HelloWorld](https://github.com/chloroplast1983/marmot-framework/wiki/HelloWorld)
 * [规范](https://github.com/chloroplast1983/marmot-framework/wiki/Rule)
 * [版本](https://github.com/chloroplast1983/marmot-framework/wiki/Version)
-        * [2.1.0](https://github.com/chloroplast1983/marmot-framework/wiki/Version/2.1.0.md)
+	* [2.1.0](https://github.com/chloroplast1983/marmot-framework/wiki/Version/2.1.0.md)
 	* [2.2.0](https://github.com/chloroplast1983/marmot-framework/wiki/Version/2.2.0.md)
 	* [2.3.0](https://github.com/chloroplast1983/marmot-framework/wiki/Version/2.3.0.md)
 		* [2.3.1](https://github.com/chloroplast1983/marmot-framework/wiki/Version/2.3.1.md)
