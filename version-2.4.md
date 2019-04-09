@@ -2,6 +2,8 @@
 
 ## 概述
 
+### 代码隔离
+
 框架修改方向基于代码可复用模式. 内部有应用场景如下:
 
 * 一套代码需要分别部署多个地方
@@ -13,7 +15,27 @@
 * 框架代码抽离为`composer`包.
 * 需要额外变动的代码则自己集成父类在修改.
 
+### mock
+
+添加`mock`支持, 添加额外的适配器`xxxMockAdapter`. 用`header`来控制输出真实接口或者`mock`接口.
+
 ### 修改如下
+
+### mock
+
+#### 是否使用`mock`接口.
+
+```
+--header "mock-status:1"
+```
+
+#### `mock-error`
+
+用来模拟错误输出
+
+```
+--header "mock:1" --header "mock-error:10"
+```
 
 #### `Application.php`
 
