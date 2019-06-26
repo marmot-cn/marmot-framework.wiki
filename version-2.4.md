@@ -2,7 +2,7 @@
 
 ## 概述
 
-### 代码隔离
+### 1. 代码隔离
 
 框架修改方向基于代码可复用模式. 内部有应用场景如下:
 
@@ -15,13 +15,13 @@
 * 框架代码抽离为`composer`包.
 * 需要额外变动的代码则自己集成父类在修改.
 
-### mock
+### 2. mock
 
 添加`mock`支持, 添加额外的适配器`xxxMockAdapter`. 用`header`来控制输出真实接口或者`mock`接口.
 
-### 修改如下
+### 详细修改
 
-### mock
+### 1. mock
 
 #### 是否使用`mock`接口.
 
@@ -37,9 +37,13 @@
 --header "mock:1" --header "mock-error:10"
 ```
 
-#### `Application.php`
+#### 添加`mockAdapter`
 
-需要实现自己的`Application.php`
+针对使用六边形模型, 添加自己的`mockAdapter`. 具体可见同步更新样例代码
+
+#### 2.`Application.php`
+
+每个业务代码需要实现自己的`Application.php`
 
 ```
 <?php
@@ -84,7 +88,7 @@ class Application implements IApplication
 
 ```
 
-#### `Core.php`
+#### 3.`Core.php`
 
 ```
 <?php
@@ -221,3 +225,8 @@ class Core extends MarmotCore
         parent::initMemcached(self::$container->get('memcached.serevice'));
     }
 ```
+
+#### 4.其他改动
+
+* 添加`IRestfulTranslator`, 在使用`GuzzleAdapter`时候需要返回该接口的翻译器. 具体翻译器代码不用改动, 只用修改该返回实现即可.
+* `RowCacheQuery`, `RowQuery`添加`fetchOne`, `fetchList`, 对代码可读性进行兼容处理, `get`表示轻量级获取, `fetch`表示远程抓取. **后续代码尽量使用`fetchOne`和`fetchList`**
