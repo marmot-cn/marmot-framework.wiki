@@ -81,8 +81,8 @@
 		* 自动化 **not done**
 		* 开发环境 **not done**
 		* 容器镜像包 **not done**
-			* 数据卷容器 **not done**
-			* 数据卷容器slim **not done**
+			* 数据卷容器 
+			* 数据卷容器slim 
 * 代码设计 **not done**
 	* SOLID **not done**
 		* 单一职责 **not done**
