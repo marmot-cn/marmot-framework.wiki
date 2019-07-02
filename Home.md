@@ -80,7 +80,7 @@
 	* 部署 **not done**
 		* 自动化 **not done**
 		* 开发环境 **not done**
-		* 容器镜像包 **not done**
+		* 容器镜像包 
 			* 数据卷容器 
 			* 数据卷容器slim 
 * 代码设计 **not done**
