@@ -1,4 +1,4 @@
-# 2.4
+# 2.4.0
 
 ## 概述
 
@@ -11,7 +11,7 @@
 
 所以这次修改方向为:
 
-* 应用层代码抽离为`composer`包.
+* 应用层代码抽离为`composer`包 [应用代码示例](https://github.com/chloroplast1983/marmot-application).
 * 框架代码抽离为`composer`包.
 * 需要额外变动的代码则自己集成父类在修改.
 

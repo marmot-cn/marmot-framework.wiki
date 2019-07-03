@@ -70,8 +70,8 @@
 ## checklist
 
 * 版本
-	* 更新文档 **not done**
-	* 升级手册 **not done**
+	* 更新文档 
+	* 升级手册 
 * Getting Started **not done**
 	* 安装 **not done**
 	* 配置文件使用 **not done**
