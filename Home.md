@@ -102,10 +102,10 @@
 		* 观察者模式 **not done**
 	* 六边形模型 **not done**
 	* CQRS **not done**
-* 基本 **not done**
-	* 路由 **not done**
-	* 日志 **not done**
-	* 验证 **not done**
+* 基本 
+	* 路由 
+	* 日志 
+	* 验证
 * 开发概念 **not done**
 	* 领域模型 **not done**
 	* 领域服务 **not done**
@@ -113,6 +113,7 @@
 	* 命令处理器 **not done**
 	* 翻译器(六边形模型) **not done**
 	* 适配器 **not done**
+	* 控件规范 **not done**
 	* Query 
 		* RowQuery **not done**
 		* RowCacheQuery **not done**

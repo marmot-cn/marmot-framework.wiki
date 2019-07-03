@@ -40,6 +40,7 @@
 	* [命令处理器](./CommandHandler)
 	* [翻译器(六边形模型)](./Translater)
 	* [适配器](./Adapter)
+	* [控件规范](./WidgetRules)
 	* Query
 		* [RowQuery](./RowQuery)
 		* [RowCacheQuery](./RowCacheQuery)
