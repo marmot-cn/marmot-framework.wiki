@@ -9,7 +9,7 @@
 		* [后端环境](./Backend)
 		* [开发环境smart脚本](./Development)
 		* [自动化](./Automation)
-		* [容器镜像包](./Image)
+		* [数据卷镜像](./Image)
 			* [数据卷容器](./DataContainer)
 			* [数据卷容器slim](./SlimDataContainer)
 * [代码设计](./CodeDesign)

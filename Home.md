@@ -72,14 +72,16 @@
 * 版本
 	* 更新文档 
 	* 升级手册 
-* Getting Started **not done**
-	* 安装 **not done**
-	* 配置文件使用 **not done**
+* Getting Started 
+	* 安装 
+	* 配置文件使用 
 	* 目录结构 **not done**
-	* 一键环境+代码 **not done**
-	* 部署 **not done**
-		* 自动化 **not done**
+	* 一步开发 **not done**
+	* 部署 
+		* 前端环境
+		* 后端环境
 		* 开发环境 **not done**
+		* 自动化 **not done**
 		* 容器镜像包 
 			* 数据卷容器 
 			* 数据卷容器slim 
