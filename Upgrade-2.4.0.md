@@ -23,3 +23,8 @@ xxx implements IRestfulTranslator
 #### 添加`fetchOne`
 
 `RowCacheQuery`, `RowQuery`添加`fetchOne`, `fetchList`, 对代码可读性进行兼容处理, `get`表示轻量级获取, `fetch`表示远程抓取. **后续代码尽量使用`fetchOne`和`fetchList`**
+
+#### Jsonapi特性变化
+
+* 原`Common\Controller\JsonApiController`改为引用`Marmot\Framework\Controller\JsonApiTrait`加载性状
+* 原`Common\View\JsonApiView`改为引用`Marmot\Framework\View\JsonApiTrait`加载性状

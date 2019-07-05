@@ -107,12 +107,13 @@
 	* 日志 
 	* 验证
 * 开发概念 
-	* 领域模型 **not done**
-	* 领域服务 **not done**
-	* 命令 **not done**
-	* 命令处理器 **not done**
-	* 翻译器(六边形模型) **not done**
-	* 适配器 **not done**
+	* 领域模型 
+	* 领域服务 
+	* 命令 
+	* 命令处理器 
+	* 翻译器(六边形模型) 
+	* 适配器 
+	* 错误规范 **not done**
 	* 控件规范 **not done**
 	* Query 
 		* RowQuery **not done**

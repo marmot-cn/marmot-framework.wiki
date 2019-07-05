@@ -41,6 +41,7 @@
 	* [翻译器(六边形模型)](./Translater)
 	* [适配器](./Adapter)
 	* [控件规范](./WidgetRules)
+	* [控件规范](./ErrorRules)
 	* Query
 		* [RowQuery](./RowQuery)
 		* [RowCacheQuery](./RowCacheQuery)
