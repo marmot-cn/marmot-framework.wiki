@@ -75,8 +75,9 @@
 * Getting Started 
 	* 安装 
 	* 配置文件使用 
-	* 目录结构 **not done**
-	* 一步开发 **not done**
+	* 目录结构 **not done** 
+	* 一步开发网站 **not done**
+	* 一步开发api **not done**
 	* 部署 
 		* 前端环境
 		* 后端环境
@@ -113,7 +114,7 @@
 	* 命令处理器 
 	* 翻译器(六边形模型) 
 	* 适配器 
-	* 错误规范 **not done**
+	* 错误规范 
 	* 控件规范 **not done**
 	* Query 
 		* RowQuery **not done**
