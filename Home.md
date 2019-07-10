@@ -115,7 +115,7 @@
 	* 翻译器(六边形模型) 
 	* 适配器 
 	* 错误规范 
-	* 控件规范 **not done**
+	* 控件规范 
 	* Query 
 		* RowQuery **not done**
 		* RowCacheQuery **not done**
@@ -129,3 +129,7 @@
 * 安全
 * 测试 **not done**
 	* 单元测试 **not done**
+
+## 其他
+
+* 代码命名规范?

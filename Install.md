@@ -5,5 +5,5 @@
 ```php
 "require": {
     "chloroplast/marmot-framework": "~x.x"
-},
+}
 ```
