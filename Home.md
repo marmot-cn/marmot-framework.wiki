@@ -75,7 +75,9 @@
 * Getting Started 
 	* 安装 
 	* 配置文件使用 
-	* 目录结构 **not done** 
+	* 目录结构 
+		* 框架目录结构 **not done**
+		* 应用目录结构 **not done**
 	* 一步开发网站 **not done**
 	* 一步开发api **not done**
 	* 部署 
@@ -105,6 +107,8 @@
 	* CQRS **not done**
 * 基本 
 	* 路由 
+		* 前端路由 **not done** 
+		* 后端路由 **not done** 
 	* 日志 
 	* 验证
 * 开发概念 
@@ -114,19 +118,27 @@
 	* 命令处理器 
 	* 翻译器(六边形模型) 
 	* 适配器 
+	* 仓库
 	* 错误规范 
 	* 控件规范 
+	* 接口请求
 	* Query 
-		* RowQuery **not done**
-		* RowCacheQuery **not done**
+		* RowQuery 
+		* RowCacheQuery 
+	* Guzzle **not done**
+		* 单条请求 **not done**
+		* 并行多条请求 **not done**
+		* 缓存 **not done**
+			* Etag **not done**
+			* Period **not done**
 * 模板
-	* `smarty`插件说明
+	* `smarty`插件说明 **not done**
 * 样例代码
-	* 前端服务层
-		* 通用模式
-		* sdk模式
+	* 前端服务层 
+		* 通用模式 **not done**
+		* sdk模式 **not done**
 	* 后端服务层
-* 安全
+* 安全 **not done**
 * 测试 **not done**
 	* 单元测试 **not done**
 

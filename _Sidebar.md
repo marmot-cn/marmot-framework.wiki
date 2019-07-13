@@ -43,18 +43,25 @@
 	* [命令处理器](./CommandHandler)
 	* [翻译器(六边形模型)](./Translater)
 	* [适配器](./Adapter)
+	* [仓库](./Repository)
 	* [控件规范](./WidgetRules)
 	* [错误规范](./ErrorRules)
-	* Query
+	* [Query](./Query)
 		* [RowQuery](./RowQuery)
 		* [RowCacheQuery](./RowCacheQuery)
+	* [Guzzle](./Guzzle)
+		* 单条请求
+		* 并行多条请求
+		* 缓存
+			* Etag
+			* Period
 * 模板
 	* `smarty`插件说明
 * 样例代码
 	* 前端服务层
 		* 通用模式
 		* sdk模式
-	* 后端服务层
+	* [后端服务层](https://github.com/chloroplast1983/marmot-backend-sample-code/)
 * 安全
 * [测试](./Test)
 	* [单元测试](./UnitTest)

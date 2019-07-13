@@ -9,3 +9,4 @@
 * Cache 编写interface 隔离 doctrione
 * Query/* 魔术数字改为常量
 * `nikic/fast-route`升级为正式版
+* 自动化创建初始化文件夹
