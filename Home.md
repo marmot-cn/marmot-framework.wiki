@@ -14,7 +14,6 @@
 	* 基于SDK开发特定业务数据接口
 	* 接口以满足特定业务功能而开发
 
-
 ## 框架简介
 
 该框架主要是基于**DDD**,**CQRS**,**六边形模型**的思路去架构.基于DDD领域驱动的微服务架构,我们可以更好的和用户方来分析项目需求(可以配合使用四色原型),大家可以使用通用的领域语言来讨论领域对象.使用composer做第三方package管理.
@@ -77,25 +76,25 @@
 	* 配置文件使用 
 	* 目录结构 
 		* 框架目录结构 **not done**
-		* 应用目录结构 **not done**
+		* 应用目录结构 
 	* 一步开发网站 **not done**
-	* 一步开发api **not done**
+	* 一步开发api **not done** @晓莉
 	* 部署 
 		* 前端环境
 		* 后端环境
-		* 开发环境 **not done**
-		* 自动化 **not done**
+		* 开发环境 
+		* 自动化 
 		* 容器镜像包 
 			* 数据卷容器 
 			* 数据卷容器slim 
 * 代码设计 **not done**
-	* SOLID **not done**
+	* SOLID **not done** @倪静
 		* 单一职责 **not done**
 		* 开放封闭 **not done**
 		* 依赖倒置 **not done**
 		* 里氏替换 **not done**
 		* 接口分离 **not done**
-	* 设计模式 **not done**
+	* 设计模式 **not done** @倪静
 		* 模板模式 **not done**
 		* 策略模式 **not done**
 		* 命令模式 **not done**
@@ -107,8 +106,8 @@
 	* CQRS **not done**
 * 基本 
 	* 路由 
-		* 前端路由 **not done** 
-		* 后端路由 **not done** 
+		* 前端路由 **not done** @晓莉
+		* 后端路由 **not done** @倪静
 	* 日志 
 	* 验证
 * 开发概念 
@@ -140,7 +139,7 @@
 	* 后端服务层
 * 安全 **not done**
 * 测试 **not done**
-	* 单元测试 **not done**
+	* 单元测试 **not done** @晓莉
 
 ## 其他
 
