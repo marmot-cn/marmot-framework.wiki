@@ -88,13 +88,13 @@
 			* 数据卷容器 
 			* 数据卷容器slim 
 * 代码设计 **not done**
-	* SOLID **not done** @倪静
+	* SOLID **not done** 
 		* 单一职责 **not done**
 		* 开放封闭 **not done**
 		* 依赖倒置 **not done**
 		* 里氏替换 **not done**
 		* 接口分离 **not done**
-	* 设计模式 **not done** @倪静
+	* 设计模式 **not done** 
 		* 模板模式 **not done**
 		* 策略模式 **not done**
 		* 命令模式 **not done**
@@ -106,8 +106,8 @@
 	* CQRS **not done**
 * 基本 
 	* 路由 
-		* 前端路由 **not done** @晓莉
-		* 后端路由 **not done** @倪静
+		* 前端路由 **not done** 
+		* 后端路由 **not done** 
 	* 日志 
 	* 验证
 * 开发概念 
@@ -124,12 +124,14 @@
 	* Query 
 		* RowQuery 
 		* RowCacheQuery 
-	* Guzzle **not done**
-		* 单条请求 **not done**
-		* 并行多条请求 **not done**
-		* 缓存 **not done**
-			* Etag **not done**
-			* Period **not done**
+		* FragmentCacheQuery 
+		* DataCacheQuery **not done**
+	* Guzzle 
+		* 单条请求 
+		* 并行多条请求 
+		* 缓存 
+			* Etag 
+			* Period 
 * 模板
 	* `smarty`插件说明 **not done**
 * 样例代码
@@ -139,7 +141,7 @@
 	* 后端服务层
 * 安全 **not done**
 * 测试 **not done**
-	* 单元测试 **not done** @晓莉
+	* 单元测试 **not done** 
 
 ## 其他
 

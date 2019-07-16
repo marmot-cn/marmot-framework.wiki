@@ -15,6 +15,7 @@
 		* Command
 		* CommandHandler
 		* Controller
+		* Cache
 		* Model
 		* Repository
 		* Translator
@@ -89,6 +90,13 @@
 
 * 接口的视图
 * 模板的视图
+
+##### 3.9 Cache
+
+保存**缓存**文件夹, 保存
+
+* [FragmentCacheQuery](./FragmentCacheQuery): 片段缓存
+* [DataCacheQuery](./DataCacheQuery): 数据缓存
 
 #### 4. WidgetRules 
 

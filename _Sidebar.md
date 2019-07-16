@@ -49,12 +49,14 @@
 	* [Query](./Query)
 		* [RowQuery](./RowQuery)
 		* [RowCacheQuery](./RowCacheQuery)
+		* [FragmentCacheQuery](./FragmentCacheQuery)
+		* [DataCacheQuery](./DataCacheQuery)
 	* [Guzzle](./Guzzle)
-		* 单条请求
-		* 并行多条请求
-		* 缓存
-			* Etag
-			* Period
+		* [单条请求](./Request)
+		* [并行多条请求](./ConcurrentRequest)
+		* [缓存](./GuzzleCache)
+			* [Etag](./GuzzleEtag)
+			* [Period](./GuzzlePeriod)
 * 模板
 	* `smarty`插件说明
 * 样例代码
