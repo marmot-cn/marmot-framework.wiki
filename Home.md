@@ -93,7 +93,7 @@
 			* 数据卷容器 
 			* 数据卷容器slim 
 * 代码设计 **not done**
-	* SOLID **not done** 
+	* SOLID 
 		* 单一职责 **not done**
 		* 开放封闭 **not done**
 		* 依赖倒置 **not done**
@@ -138,11 +138,14 @@
 			* Etag 
 			* Period 
 * 模板
-	* `smarty`插件说明 **not done**
+	* `smarty`插件说明 
+		* widget
+		* marmotencode
+		* csrf **not done**
 * 样例代码
 	* 前端服务层 
 		* 通用模式 **not done**
-		* sdk模式 **not done**
+		* sdk模式 
 	* 后端服务层
 * 安全 **not done**
 * 测试 **not done**

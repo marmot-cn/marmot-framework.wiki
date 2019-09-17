@@ -67,11 +67,14 @@
 			* [Etag](./GuzzleEtag)
 			* [Period](./GuzzlePeriod)
 * 模板
-	* `smarty`插件说明
+	* [smarty 插件说明](./SmartyPlugins)
+		* [加密](./SmartyPluginsMarmotEncode)
+		* [widget](./SmartyPluginsWidget)
+		* [csrf](./SmartyPluginsCSRF)
 * 样例代码
 	* 前端服务层
 		* 通用模式
-		* sdk模式
+		* [sdk模式](https://github.com/marmot-cn/marmot-sdk-sample-code/)
 	* [后端服务层](https://github.com/chloroplast1983/marmot-backend-sample-code/)
 * 安全
 * [测试](./Test)
