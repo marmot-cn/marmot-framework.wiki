@@ -1,1 +1,52 @@
-* 开放封闭原则
+# 开放封闭原则（OCP，Open Close Principle）
+
+## 概述
+
+对象应该对扩展开放，对修改封闭。即可扩展，不可修改。
+
+## 示例
+
+当用户在支付订单时，可以选择多种支付方式，我们可以对支付方式进行抽象：
+
+* 微信支付
+* 支付宝支付
+* 银联支付
+
+```php
+class User
+{
+    public function pay(IPayMode $payMode) : bool
+    {
+        return $payMode->pay();
+    }
+}
+
+interface IPayMode
+{
+    public function pay() : bool;
+}
+
+class WeChatPayMode implements IPayMode
+{
+    public function pay() : bool
+    {
+        # code...
+    }
+}
+
+class AliPayMode implements IPayMode
+{
+    public function pay() : bool
+    {
+        # code...
+    }
+}
+
+class UnionPayMode implements IPayMode
+{
+    public function pay() : bool
+    {
+        # code...
+    }
+}
+```
