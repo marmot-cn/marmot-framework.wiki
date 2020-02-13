@@ -6,11 +6,11 @@
 
 ## 示例
 
-这里我们以一个函数为例，我们首先有一个检查分销商品的功能，改检查需要细分为：
+这里我们以一个函数为例，我们首先有一个检查分销商品的功能，该检查需要细分为：
 
 * 该商品是否上架
 * 该商品是否不属于自己
-* 该商品是否没被采购（如果没采购则不能卖）
+* 该商品是否没有被采购（如果没采购则不能出售）
 
 ```php
 protocted function verifyDistributionProduct() : bool
@@ -31,7 +31,10 @@ private function isDistributionProductOnSale() : bool
 
 private function isDistributionProductNotPurchased() : bool
 {
-	...
+	# code...
 }
 
-private function isDistributionProduct
+private function isDistributionProductNotBelongToSelf() : bool
+{
+	# code...
+}
