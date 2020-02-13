@@ -1,4 +1,4 @@
-# 开放封闭原则（OCP，Open Close Principle）
+# 开放封闭原则（OCP，Open Closed Principle）
 
 ## 概述
 
