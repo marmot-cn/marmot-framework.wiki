@@ -1,4 +1,4 @@
-# 单一职责原则（SRP，Single Responsibility Principle）
+# 单一职责原则（SRP）
 
 ## 概述
 
@@ -34,8 +34,4 @@ private function isDistributionProductNotPurchased() : bool
 	...
 }
 
-private function isDistributionProductNotBelongToSelf() : bool
-{
-    ...
-}
-```
+private function isDistributionProduct
