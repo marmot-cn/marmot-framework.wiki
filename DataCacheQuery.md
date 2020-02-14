@@ -14,8 +14,6 @@
 
 ## 示例
 
-将用户的session信息数据进行缓存
-
 ```php
 class MemberSessionDataCacheQuery extends DataCacheQuery
 {
@@ -25,3 +23,4 @@ class MemberSessionDataCacheQuery extends DataCacheQuery
     }
 }
 ```
+* `new MemberSessionCache()`缓存层
