@@ -13,7 +13,7 @@
 * 银联支付
 
 ```php
-class User
+class Order
 {
     public function pay(IPayMode $payMode) : bool
     {
@@ -51,4 +51,4 @@ class UnionPayMode implements IPayMode
 }
 ```
 
-此时，`User`是高层模块，`WeChatPayMode`是低层模块，他们之间通过`IPayMode`进行解耦。
+此处，`Order`是高层模块，`WeChatPayMode`是低层模块，他们之间通过`IPayMode`进行解耦。
