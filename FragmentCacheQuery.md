@@ -19,14 +19,14 @@
 
 ## 示例
 
-```
-
+```php
 class NewsFragmentCacheQuery extends FragmentCacheQuery
 {
     const TTL = 60;
- 	...
+    
+    # code...
  	
- 	protected function fetchCacheData()
+    protected function fetchCacheData()
     {
     	//获取新闻数据
     	return $data;
