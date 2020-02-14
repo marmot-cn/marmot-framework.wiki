@@ -13,7 +13,7 @@
 * 银联支付
 
 ```php
-class User
+class Order
 {
     public function pay(IPayMode $payMode) : bool
     {
