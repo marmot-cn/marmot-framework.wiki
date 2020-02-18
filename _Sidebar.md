@@ -28,7 +28,7 @@
 		* [开放封闭](./OpenClosedPrinciple)
 		* [依赖倒置](./DependencyInversionPrinciple)
 		* [里氏替换](./LiskovSubstitutionPrinciple)
-		* [接口分离](./InterfaceSegregationPrinciple)
+		* [接口隔离](./InterfaceSegregationPrinciple)
 	* [设计模式](./DesignPattern)
 		* [模板模式](./TemplatePattern)
 		* [策略模式](./StrategyPattern)

@@ -81,7 +81,7 @@
 		* 项目字典
 		* 控件规范 
 		* 错误规范 
-		* 接口文档 **not done**
+		* 接口文档
 	* 一步开发网站 **not done**
 	* 一步开发api **not done** @晓莉
 	* 部署 
@@ -92,16 +92,16 @@
 		* 容器镜像包 
 			* 数据卷容器 
 			* 数据卷容器slim 
-* 代码设计 **not done**
+* 代码设计
 	* SOLID 
-		* 单一职责 **not done**
-		* 开放封闭 **not done**
-		* 依赖倒置 **not done**
+		* 单一职责
+		* 开放封闭
+		* 依赖倒置
 		* 里氏替换 **not done**
-		* 接口分离 **not done**
-	* 设计模式 **not done** 
+		* 接口隔离 **not done**
+	* 设计模式
 		* 模板模式 **not done**
-		* 策略模式 **not done**
+		* 策略模式
 		* 命令模式 **not done**
 		* 工厂模式 **not done**
 		* 代理模式 **not done**
@@ -112,7 +112,7 @@
 * 基本 
 	* 路由 
 		* 前端路由  
-		* 后端路由 **not done** 
+		* 后端路由
 	* 日志 
 	* 验证
 * 开发概念 
@@ -130,7 +130,7 @@
 		* RowQuery 
 		* RowCacheQuery 
 		* FragmentCacheQuery 
-		* DataCacheQuery **not done**
+		* DataCacheQuery
 	* Guzzle 
 		* 单条请求 
 		* 并行多条请求 
