@@ -102,11 +102,11 @@
 	* 设计模式
 		* 模板模式 **not done**
 		* 策略模式
-		* 命令模式 **not done**
-		* 工厂模式 **not done**
-		* 代理模式 **not done**
+		* 命令模式 
+		* 工厂模式
+		* 代理模式 
 		* 门面模式 **not done**
-		* 观察者模式 **not done**
+		* 观察者模式 
 	* 六边形模型 **not done**
 	* CQRS **not done**
 * 基本 
